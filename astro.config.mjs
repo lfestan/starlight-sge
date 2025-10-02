@@ -10,7 +10,7 @@ import astroD2 from 'astro-d2'
 export default defineConfig({
 	// para configurar github pages
 	site: 'https://lfestan.github.io', //tu usuario de github
-	base: '/starlight-sge', // el nombre del repositorio
+	base: '/starlight-sge', // el nombre del repositorio   
 
 	integrations: [astroD2(), // starlight
 	starlight({
