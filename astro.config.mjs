@@ -9,8 +9,8 @@ import astroD2 from 'astro-d2'
 // https://astro.build/config
 export default defineConfig({
 	// para configurar github pages
-	site: 'https://mario-iesdoctorbalmis.github.io', //tu usuario de github
-	base: '/starlight', // el nombre del repositorio
+	site: 'https://lfestan.github.io', //tu usuario de github
+	base: '/starlight-sge', // el nombre del repositorio
 
 	integrations: [astroD2(), // starlight
 	starlight({
